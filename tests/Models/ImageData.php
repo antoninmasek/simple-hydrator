@@ -2,11 +2,13 @@
 
 namespace AntoninMasek\SimpleHydrator\Tests\Models;
 
+use AntoninMasek\SimpleHydrator\Attributes\Key;
+
 class ImageData
 {
-    #[\AntoninMasek\SimpleHydrator\Attributes\Key('ExifImageWidth')]
+    #[Key('ExifImageWidth')]
     public int $width;
 
-    #[\AntoninMasek\SimpleHydrator\Attributes\Key('ExifImageHeight')]
+    #[Key('ExifImageHeight')]
     public int $height;
 }
